@@ -1,0 +1,23 @@
+{
+  "id": "zhang-chen-li-yuan-2025-totient-question-3-1",
+  "revision": 1,
+  "problem_ids": [
+    "zhang-chen-li-yuan-2025-totient-question-3-1"
+  ],
+  "topic": "Question 3.1 of Zhang, Chen, Li and Yuan on quotients of powers of Euler’s totient",
+  "title": "Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "abstract": "We answer Question 3.1 of Zhang, Chen, Li and Yuan (arXiv:2502.18252v1, §3, p. 14) affirmatively by choosing one auxiliary prime so that every positive rational is a quotient φ(m²)³/φ(n²)⁵ with every prime of n dividing m. For unequal positive exponents a < b and positive integers r, s, we characterize the values of φ(mʳ)ᵃ/φ(nˢ)ᵇ with prescribed primes dividing m alone and no primes dividing n alone whenever gcd(ar,bs) divides b−a. This gives the remaining case in the classification of exponents for unrestricted representations.",
+  "summary": "A criterion for prescribed prime divisors gives a classification of universal totient quotients and answers Zhang, Chen, Li and Yuan’s Question 3.1 affirmatively.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/151c0ee11f92f0a002d8dd280aaff9240d1232ab/D5/S3/Arith/Factorization/ZhangTotientQuotient.lean"
+}

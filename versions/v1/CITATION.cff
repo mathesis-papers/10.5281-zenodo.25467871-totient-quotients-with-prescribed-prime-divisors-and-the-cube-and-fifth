@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-21"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhang-chen-li-yuan-2025-totient-question-3-1?version=1"
+license: "CC-BY-4.0"

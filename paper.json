@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75456,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "b0fd7adee899da193fc30bac164be6ee7b728c4eacca349d845d87ad0ca1d32f",
+      "sha256": "b0fd7adee899da193fc30bac164be6ee7b728c4eacca349d845d87ad0ca1d32f"
+    },
+    "source": {
+      "bytes": 8661,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4d6a851c869868c6386646017cc72bf56fc4ea2adb4ebd0aa5704142b02c4dc2",
+      "sha256": "4d6a851c869868c6386646017cc72bf56fc4ea2adb4ebd0aa5704142b02c4dc2"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Question 3.1 of Zhang, Chen, Li and Yuan (arXiv:2502.18252v1, §3, p. 14) affirmatively by choosing one auxiliary prime so that every positive rational is a quotient φ(m²)³/φ(n²)⁵ with every prime of n dividing m. For unequal positive exponents a < b and positive integers r, s, we characterize the values of φ(mʳ)ᵃ/φ(nˢ)ᵇ with prescribed primes dividing m alone and no primes dividing n alone whenever gcd(ar,bs) divides b−a. This gives the remaining case in the classification of exponents for unrestricted representations.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "151c0ee11f92f0a002d8dd280aaff9240d1232ab",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/151c0ee11f92f0a002d8dd280aaff9240d1232ab/D5/S3/Arith/Factorization/ZhangTotientQuotient.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75456,
+      "sha256": "b0fd7adee899da193fc30bac164be6ee7b728c4eacca349d845d87ad0ca1d32f",
+      "url": "/api/v1/collected-papers/zhang-chen-li-yuan-2025-totient-question-3-1/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T04:10:13.649650380Z",
+    "record": "zhang-chen-li-yuan-2025-totient-question-3-1",
+    "repository_name": "10.5281-zenodo.25467871-totient-quotients-with-prescribed-prime-divisors-and-the-cube-and-fifth",
+    "source": {
+      "bytes": 8661,
+      "sha256": "4d6a851c869868c6386646017cc72bf56fc4ea2adb4ebd0aa5704142b02c4dc2",
+      "url": "/api/v1/collected-papers/zhang-chen-li-yuan-2025-totient-question-3-1/files/source?version=1"
+    },
+    "title": "Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T04:10:13.649650380Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "zhang-chen-li-yuan-2025-totient-question-3-1"
+  }
+}

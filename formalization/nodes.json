@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:zhang-chen-li-yuan-2025-totient-question-3-1:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "151c0ee11f92f0a002d8dd280aaff9240d1232ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/151c0ee11f92f0a002d8dd280aaff9240d1232ab/D5/S3/Arith/Factorization/ZhangTotientQuotient.lean"
+      },
+      "lineage": "collected:zhang-chen-li-yuan-2025-totient-question-3-1:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-chen-li-yuan-2025-totient-question-3-1",
+      "scope": "in_scope",
+      "statement": "Let $a,b,r,s$ be positive integers with $a<b$. Put $h=b-a$,\n$d=\\gcd(ar,bs)$ and $g=\\gcd(ar,h)$, and suppose $d\\mid h$.\nFor a positive rational $q$ and a finite set $T$ of primes put\n\\[\n H=\\prod_{t\\in T}(t-1),\\qquad f_p=v_p(q)-a v_p(H),\n\\]\nwhere $v_p$ is the exponent of the prime $p$ in a rational number and the\nempty product is one. There exist positive integers $m,n$ with\n\\[\n q=\\frac{\\varphi(m^r)^a}{\\varphi(n^s)^b},\\qquad\n \\{p\\text{ prime}:p\\mid m,\\ p\\nmid n\\}=T,\\qquad\n p\\mid n\\ \\Longrightarrow\\ p\\mid m\\quad(p\\text{ prime}),\n\\]\nwhere $\\varphi$ is Euler's totient, if and only if\n\\begin{equation}\n g\\mid f_p+a\\quad(p\\in T),\\qquad d\\mid f_p\\quad(p\\text{ prime outside }T).\n\\end{equation}\nWhen these conditions hold, for every sufficiently large integer $L$\none can take the common primes to be all primes at most $L$ outside $T$\ntogether with at most one prime in $(L,2L)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan",
+      "toolchain": null,
+      "version": 1,
+      "work": "zhang-chen-li-yuan-2025-totient-question-3-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:zhang-chen-li-yuan-2025-totient-question-3-1:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "151c0ee11f92f0a002d8dd280aaff9240d1232ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/151c0ee11f92f0a002d8dd280aaff9240d1232ab/D5/S3/Arith/Factorization/ZhangTotientQuotient.lean"
+      },
+      "lineage": "collected:zhang-chen-li-yuan-2025-totient-question-3-1:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-chen-li-yuan-2025-totient-question-3-1",
+      "scope": "in_scope",
+      "statement": "Let $a,b,r,s$ be positive integers with $a<b$ and put $d=\\gcd(ar,bs)$.\nEvery positive rational is $\\varphi(m^r)^a/\\varphi(n^s)^b$\nfor positive integers $m,n$, where $\\varphi$ is Euler's totient, if and only if\n\\[\n d=1\\qquad\\text{or}\\qquad d=\\gcd(ar,b-a)=2\\ \\text{ and }a,b\\text{ are odd}.\n\\]\nIn either case every prime of $n$ can be required to divide $m$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan",
+      "toolchain": null,
+      "version": 1,
+      "work": "zhang-chen-li-yuan-2025-totient-question-3-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:zhang-chen-li-yuan-2025-totient-question-3-1:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "151c0ee11f92f0a002d8dd280aaff9240d1232ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/151c0ee11f92f0a002d8dd280aaff9240d1232ab/D5/S3/Arith/Factorization/ZhangTotientQuotient.lean"
+      },
+      "lineage": "collected:zhang-chen-li-yuan-2025-totient-question-3-1:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-chen-li-yuan-2025-totient-question-3-1",
+      "scope": "in_scope",
+      "statement": "For coprime positive odd integers $a<b$, each positive rational $q$ satisfies\n\\[q=\\varphi(m^2)^a/\\varphi(n^2)^b\\]\nfor some positive integers $m,n$ with every\nprime divisor of $n$ dividing $m$, where $\\varphi$ is Euler's totient.\nIn particular this holds for $a=3,b=5$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan",
+      "toolchain": null,
+      "version": 1,
+      "work": "zhang-chen-li-yuan-2025-totient-question-3-1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:zhang-chen-li-yuan-2025-totient-question-3-1:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "151c0ee11f92f0a002d8dd280aaff9240d1232ab",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/151c0ee11f92f0a002d8dd280aaff9240d1232ab/D5/S3/Arith/Factorization/ZhangTotientQuotient.lean"
+      },
+      "lineage": "collected:zhang-chen-li-yuan-2025-totient-question-3-1:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zhang-chen-li-yuan-2025-totient-question-3-1",
+      "scope": "in_scope",
+      "statement": "For positive integers $r,s$, every positive rational has the form\n$\\varphi(m^r)/\\varphi(n^s)$ for positive integers $m,n$, with $\\varphi$\nEuler's totient, if and only if $\\gcd(r,s)=1$ or $r=s=2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan",
+      "toolchain": null,
+      "version": 1,
+      "work": "zhang-chen-li-yuan-2025-totient-question-3-1"
+    }
+  ]
+}
