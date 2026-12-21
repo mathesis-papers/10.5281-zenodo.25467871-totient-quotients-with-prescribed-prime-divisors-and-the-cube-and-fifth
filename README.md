@@ -5,13 +5,15 @@
 We answer Question 3.1 of Zhang, Chen, Li and Yuan (arXiv:2502.18252v1, §3, p. 14) affirmatively by choosing one auxiliary prime so that every positive rational is a quotient φ(m²)³/φ(n²)⁵ with every prime of n dividing m. For unequal positive exponents a < b and positive integers r, s, we characterize the values of φ(mʳ)ᵃ/φ(nˢ)ᵇ with prescribed primes dividing m alone and no primes dividing n alone whenever gcd(ar,bs) divides b−a. This gives the remaining case in the classification of exponents for unrestricted representations.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25467872](https://doi.org/10.5281/zenodo.25467872)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25467871](https://doi.org/10.5281/zenodo.25467871)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [zhang-chen-li-yuan-2025-totient-question-3-1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhang-chen-li-yuan-2025-totient-question-3-1?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhang-chen-li-yuan-2025-totient-question-3-1?version=1
+Haobo Ma, Wenlin Zhang (2026). Totient quotients with prescribed prime divisors and the cube and fifth power question of Zhang, Chen, Li and Yuan. Mathesis, version 1. https://doi.org/10.5281/zenodo.25467872
 
 ## Statement progress
 
